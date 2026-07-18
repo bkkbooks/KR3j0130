@@ -22,7 +22,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3j0130_000.yaml, hash: 'sha256:6fe9ea84cc296c3410f2a60d57a53a6bb43d7f4f6ff15c04bdd59945d7dfc824'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3j0130_000.markers.yaml, hash: 'sha256:b013bd3f09c3789c95cacc24d21be428848c50a8a348d80e2ca5cf6e5fe62472'}
+  - {seq: 0, role: markers, filename: assets/KR3j0130_000.markers.yaml, hash: 'sha256:27c6a7ef42da727b26fe98a21618bd6574fc1e80309a65d824fc502cdd64754c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,7 @@ table_of_contents:
   label: 脚氣集
   type: section
   level: 1
-hash: sha256:49c5f44e5057b612e4246bb2cfff25fea8274123cf5e351f59afaee4858e044c
+hash: sha256:ba2171fabb6a65c257c25d7a948fb1887f9fc0c353a9854126c135a893e120b8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
